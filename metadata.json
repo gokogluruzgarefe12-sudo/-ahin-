@@ -1,0 +1,6 @@
+{
+  "name": "XOX Oyunu",
+  "description": "Modern tasarımlı, yapay zekaya veya arkadaşınıza karşı oynayabileceğiniz XOX (Tic-Tac-Toe) strateji oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

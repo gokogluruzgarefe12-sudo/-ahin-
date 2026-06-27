@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">XOX Oyunu</string>
+    <string name="title_game">XOX Strateji</string>
+    <string name="mode_ai">🤖 Bot\'a Karşı</string>
+    <string name="mode_two_player">👥 2 Oyuncu</string>
+    <string name="player_x">Oyuncu X</string>
+    <string name="player_o">Oyuncu O</string>
+    <string name="bot_o">Yapay Zeka</string>
+    <string name="turn_x">Sıra: Oyuncu X</string>
+    <string name="turn_o">Sıra: Oyuncu O</string>
+    <string name="turn_bot">Bot düşünüyor...</string>
+    <string name="win_x">🎉 Oyuncu X Kazandı!</string>
+    <string name="win_o">🎉 Oyuncu O Kazandı!</string>
+    <string name="win_bot">🤖 Yapay Zeka Kazandı!</string>
+    <string name="draw">🤝 Oyun Berabere!</string>
+    <string name="btn_play_again">Tekrar Oyna</string>
+    <string name="btn_reset_scores">Skorları Sıfırla</string>
+</resources>
